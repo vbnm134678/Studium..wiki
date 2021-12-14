@@ -3,7 +3,7 @@ Studium is study helper program that using Drowsiness Detection and OpenPose wit
 Not perfect now.
 
 # Key features
-Using Opensource https://github.com/akshaybahadur21/Drowsiness_Detection / https://github.com/felixchenfy/Realtime-Action-Recognitio. And Using gif file with using https://github.com/kairess/animated-wallpaper-sticker. The UI is made by PyQt designer.
+Using Opensource https://github.com/akshaybahadur21/Drowsiness_Detection / https://github.com/felixchenfy/Realtime-Action-Recognitio. And Using gif file with using https://github.com/kairess/animated-wallpaper-sticker. <br>The UI is made by PyQt designer.
 
 # Motivation
 By covid19 almost study is changed to non-contact. But be a non-contact study is hard to get used to right away. Because there are reasons like using phone, drowsiness, lazy, boring etc. So we want to build helping program to help students adapting non-contact study more easier. 
