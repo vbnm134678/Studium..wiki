@@ -5,4 +5,8 @@ Not perfect now.
 # Key features
 Use of Opensource https://github.com/akshaybahadur21/Drowsiness_Detection and https://github.com/felixchenfy/Realtime-Action-Recognitio. And Using gif file with using https://github.com/kairess/animated-wallpaper-sticker. The UI is made by PyQt designer.
 
-#
+# Motivation
+By covid19 almost study is changed to non-contact. But be a non-contact study is not easy to 
+
+# YouTube link
+https://www.youtube.com/watch?v=picmEMniSKI&t=2s
